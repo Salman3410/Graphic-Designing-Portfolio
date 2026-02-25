@@ -11,7 +11,7 @@
     />
     <link rel="icon" href="images/favicon.png" type="image/png" />
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js" defer></script>
-
+    
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3404665145185739"
      crossorigin="anonymous"></script>
 
@@ -23,28 +23,6 @@
 <!-- Swiper JS -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
 
-
-    <!-- Feedback Button -->
-    <button id="feedbackBtn" class="feedback-btn">Give Feedback</button>
-
-    <!-- Feedback Modal -->
-    <div id="feedbackModal" class="modal">
-    <div class="modal-content">
-    <span class="close">&times;</span>
-    <h2>Send Your Feedback</h2>
-    <form id="feedbackForm">
-      <input type="text" name="name" placeholder="Your Name" required />
-      <input type="email" name="email" placeholder="Your Email" required />
-      <textarea name="message" placeholder="Your Message (max 500 chars)" rows="5" maxlength="500" required></textarea>
-
-      <!-- Optional reCAPTCHA -->
-      <div class="g-recaptcha" data-sitekey="6LcnqdcrAAAAAOSVPwd4tyVfLshB_saytGXy8GWi"></div>
-
-      <button type="submit">Submit Feedback</button>
-    </form>
-    <p class="success-msg" style="display:none;">Thanks! Your feedback is submitted.</p>
-    </div>
-    </div>
 
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7X6XK76PNC"></script>
@@ -664,24 +642,6 @@
       </div>
     </section>
 
-    <section id="feedback-section">
-  <h2>Feedbacks</h2>
-
-  <!-- Swiper Container -->
-  <div class="feedback-swiper swiper-container">
-    <div id="feedbacksContainer" class="swiper-wrapper">
-      <!-- Feedback slides will be injected here by feedback.js -->
-    </div>
-
-    <!-- Swiper Pagination -->
-    <div class="swiper-pagination"></div>
-
-    <!-- Swiper Navigation -->
-    <div class="swiper-button-next"></div>
-    <div class="swiper-button-prev"></div>
-  </div>
-</section>
-
     <div class="last-text">
       <p>Developed with love by Sam © 2025</p>
     </div>
@@ -701,8 +661,5 @@
 
     <script type="module" src="main.js"></script>
 
-    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-
-    <script type="module" src="feedback.js"></script>
   </body>
 </html>

@@ -5,7 +5,6 @@ import {
   collection,
   getDocs,
   query,
-  where,
   orderBy,
 } from "https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js";
 
@@ -30,7 +29,6 @@ async function loadDisplayedFeedbacks() {
   try {
     const feedbackQuery = query(
       collection(db, "feedbacks"),
-      where("display", "==", true),
       orderBy("timestamp", "desc")
     );
 

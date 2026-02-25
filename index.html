@@ -41,11 +41,12 @@
   
   <body>
     <header class="header">
-      <div class="menu-btn" id="menu-btn">&#9776;</div>
+      <button class="menu-btn" id="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">&#9776;</button>
 
       <a href="#" class="Thumbnail">Sam Portfolio</a>
 
-      <nav class="navbar">
+      <nav class="navbar" id="site-nav" aria-label="Primary">
+        <button class="nav-close" id="nav-close" type="button" aria-label="Close menu">Cancel</button>
         <a href="#home" style="--i: 1" class="active">Home</a>
         <a href="#about" style="--i: 2">About</a>
         <a href="#services" style="--i: 3">Services</a>
@@ -652,17 +653,7 @@
 
     <!-- JS -->
     <script type="module" src="main.js"></script>
-    <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const navbar = document.querySelector(".navbar");
-
-      menuBtn.addEventListener("click", () => {
-        navbar.classList.toggle("active");
-        menuBtn.textContent = navbar.classList.contains("active") ? "✖" : "☰";
-      });
-    </script>
-
-    <script type="module" src="main.js"></script>
 
   </body>
 </html>
+

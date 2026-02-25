@@ -46,7 +46,7 @@ body {
 .gallery-wrap {
   max-width: 1280px;
   margin: 28px auto 48px;
-  padding: 0 20px;
+  padding: 0 12px;
 }
 
 .category {
@@ -67,9 +67,9 @@ body {
 }
 
 .non-thumbnail-category .design-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .pair-row {
@@ -101,7 +101,11 @@ body {
 }
 
 .non-thumbnail-category .design-media {
-  aspect-ratio: var(--media-ratio, 4 / 3);
+  aspect-ratio: 3 / 4;
+  max-height: none;
+  background: #052036;
+  border-radius: 12px;
+  padding: 0;
 }
 
 .design-media img {
@@ -119,13 +123,6 @@ body {
   transform: scale(1.01);
   z-index: 2;
   position: relative;
-  /* box-shadow: 0 0 0 3px rgba(0, 238, 255, 0.75), 0 12px 28px rgba(0, 238, 255, 0.25); */
-}
-
-@media (max-width: 980px) {
-  .thumbnail-category .design-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 body.lightbox-open .page-header,
@@ -186,9 +183,6 @@ body.lightbox-open {
 @media (max-width: 640px) {
   .page-title {
     font-size: 1.2rem;
-  }
-  .thumbnail-category .design-grid {
-    grid-template-columns: 1fr;
   }
   .pair-row {
     grid-template-columns: 1fr;

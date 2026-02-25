@@ -1,0 +1,174 @@
+body {
+  font-family: "Arial Black", sans-serif;
+  background: linear-gradient(270deg, #0ef, #0cc, #14f, #0ef);
+  background-size: 800% 800%;
+  animation: gradientMove 15s ease infinite;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+/* Gradient animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+#pushBtn {
+  background: #0ef;
+  color: #111;
+  font-weight: bold;
+  border: 2px solid #0ef;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  border-radius: 8px;
+}
+#pushBtn:hover {
+  background: #0cc;
+  color: #fff;
+}
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #0ef;
+  text-transform: uppercase;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #111;
+  color: #0ef;
+  font-weight: bold;
+  border: 2px solid #0ef;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+.logout-btn:hover {
+  background: #0ef;
+  color: #111;
+  transform: scale(1.05);
+}
+
+/* Table */
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+thead th {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #0ef;
+  text-transform: uppercase;
+}
+
+tbody td {
+  padding: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+/* Buttons inside table or push button */
+.display-btn,
+#pushBtn {
+  background: #0ef;
+  color: #111;
+  font-weight: bold;
+  border: 2px solid #0ef;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.display-btn:hover,
+#pushBtn:hover {
+  background: #111;
+  color: #0ef;
+  transform: scale(1.05);
+}
+
+.display-btn:active {
+  transform: translateY(2px);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 1rem;
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 0.5rem;
+  }
+
+  td {
+    padding: 0.5rem;
+    text-align: right;
+    position: relative;
+    border: none;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    width: 50%;
+    padding-left: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+    color: #0ef;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}

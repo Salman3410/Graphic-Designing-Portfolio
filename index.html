@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+    <link
+      href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js" defer></script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3404665145185739"
+     crossorigin="anonymous"></script>
+
+    <!-- Swiper CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+/>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+
+    <!-- Feedback Button -->
+    <button id="feedbackBtn" class="feedback-btn">Give Feedback</button>
+
+    <!-- Feedback Modal -->
+    <div id="feedbackModal" class="modal">
+    <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Send Your Feedback</h2>
+    <form id="feedbackForm">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message (max 500 chars)" rows="5" maxlength="500" required></textarea>
+
+      <!-- Optional reCAPTCHA -->
+      <div class="g-recaptcha" data-sitekey="6LcnqdcrAAAAAOSVPwd4tyVfLshB_saytGXy8GWi"></div>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <p class="success-msg" style="display:none;">Thanks! Your feedback is submitted.</p>
+    </div>
+    </div>
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7X6XK76PNC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7X6XK76PNC');
+</script>
+
+
+
+
+  </head>
+  
+  <body>
+    <header class="header">
+      <div class="menu-btn" id="menu-btn">&#9776;</div>
+
+      <a href="#" class="Thumbnail">Sam Portfolio</a>
+
+      <nav class="navbar">
+        <a href="#home" style="--i: 1" class="active">Home</a>
+        <a href="#about" style="--i: 2">About</a>
+        <a href="#services" style="--i: 3">Services</a>
+        <a href="#portfolio" style="--i: 4">Portfolio</a>
+        <a href="#contact" style="--i: 5">Contact</a>
+        
+        
+      </nav>
+    </header>
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Sam</h1>
+        <h3>And I'm a <span class="text"></span></h3>
+        <p>
+          I'm a Graphic Designer with great experience about 1+ year.
+          <br />expertise is to craft CTR boost Thumbnails, Poster Designs,
+          <br />Magazine or Book Cover, Photo Manipulation, etc.
+        </p>
+        <div class="home-sci">
+          <a href="https://www.instagram.com/_.34.ssp/" target="_blank" style="--i: 7"><i class="bxl bx-instagram"></i> </a>
+          <a href="https://www.linkedin.com/in/m-salman-saeed-466486373/" target="_blank" style="--i: 8"><i class="bxl bx-linkedin-square"></i> </a>
+          <a href="https://www.fiverr.com/salman_4321/make-scroll-stopping-thumbnails-for-max-youtube-views" target="_blank" style="--i: 9"><i class="bxl bx-fiverr"></i> </a>
+          <a href="https://wa.me/qr/Q3VVRFTGTB3ZE1" target="_blank" style="--i: 10"><i class="bxl bx-whatsapp"></i> </a>
+        </div>
+        <a href="#about" class="btn-box">More About Me</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About<span>Me</span></h2>
+        <h4>Graphic Designer</h4>
+        <p>
+          I'm a passionate Graphic Designer with over 1 year of professional<br />
+          experience, specializing in Thumbnail Designs, Magazine & Book
+          Covers,<br />
+          Minimal & Funky Poster Designs, and Photo Manipulation. My designs<br />
+          focus on being eye-catching, modern, and performance driven whether<br />
+          it's creating high CTR thumbnails for digital platforms, aesthetic<br />
+          magazine covers, or unique posters that mix minimal elegance with<br />
+          funky creativity. With a strong eye for detail and trend-driven<br />
+          creativity, I deliver visuals that not only stand out but also
+          connect<br />
+          with audiences and boost engagement.
+        </p>
+
+        <a href="#" class="btn-box">More About Me</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="service" id="services">
+        <div class="container">
+          <h1 class="sub-title">My <span>Services</span></h1>
+          <div class="services-list">
+            <div>
+              <i class="bx bx-image-landscape" style="color: #0ef"></i>
+              <h2>Youtube Thumbnails</h2>
+              <p>
+                I create high-CTR, eye-catching YouTube thumbnails that grab
+                attention instantly and boost video clicks. My designs combine
+                bold typography, vibrant colors, and clear visuals to make your
+                content stand out in the feed.
+              </p>
+              <a href="#" class="read">Learn more</a>
+            </div>
+            <div>
+              <i class="bx bx-image" style="color: #0ef"></i>
+              <h2>Magazine Design</h2>
+              <p>
+                I design modern, aesthetic magazine covers that captivate
+                readers at first glance. My layouts balance bold headlines,
+                striking imagery, and clean typography to create covers that not
+                only attract attention but also reflect the magazine's unique
+                identity.
+              </p>
+              <a href="#" class="read">Learn more</a>
+            </div>
+            <div>
+              <i class="bx bx-image-alt" style="color: #0ef"></i>
+              <h2>Poster & Product Design</h2>
+              <p>
+                I create impactful poster and product poster designs that grab
+                attention and communicate messages effectively. My work blends
+                bold typography, vibrant visuals, and modern layouts with
+                creativity, ensuring posters that not only stand out but also
+                highlight products in a way that attracts customers and drives
+                engagement.
+              </p>
+              <a href="#" class="read">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section>
+      <div id="portfolio" id="project">
+        <div class="main-text" id="project">
+          <h2>Latest <span>Project</span></h2>
+          <h4>Thumbnail <span>Designs</span></h4>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Trends.jpg" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  A powerful cinematic design that reveals hidden stories and raw reality built with sharp contrasts and compelling visuals that demand attention.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/Intro-Thumbnail-1.png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  An electrifying gaming thumbnail packed with high impact visuals, bold energy, and striking contrast a design built to stand out, capture excitement, and drive unstoppable clicks.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Atikur How To Handle 1v4 Situation Thumbnail .png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  A dynamic gaming thumbnail bursting with intensity, bold contrast, and sharp design built to showcase ultimate skill, fearless action, and the thrill of outnumbered battles.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/Thumbnail Bape set.png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  A bold, high-octane thumbnail radiating intensity, precision, and fearless energy designed to dominate attention and ignite clicks instantly.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/1vs4 Clutch.png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  An adrenaline-charged thumbnail bursting with intensity and sharp visuals capturing the thrill, strategy, and fearless energy of clutch gameplay in every frame.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/20kills.png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  High-energy thumbnails with vibrant effects and bold text to
+                  showcase intense gameplay moments and boost clicks.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+          </div>
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/FF velocity montage.png" />
+              <div class="layer">
+                <h5>Thumbnail Design</h5>
+                <p>
+                  High-energy thumbnails with vibrant effects and bold text to
+                  showcase intense gameplay moments and boost clicks.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="main-text" id="project">
+          <h4>Poster <span>Designs</span></h4>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/biryani.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                  Aromatic basmati rice layered with tender meat, rich spices, and a burst of flavors the perfect feast in every bite!
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/Cupcake.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                  Delight in our soft, fluffy cupcakes topped with creamy pink frosting sweet, charming, and made to brighten your day! 🌸🧁
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            
+
+            <div class="row">
+              <img src="images/Slyce.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                  Juicy, sun-ripened peaches sliced fresh and served with love a burst of sweetness in every bite!
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+           
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Pak.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                  Celebrate the spirit of freedom and unity this 14th August honoring our nation, our pride, and our independence. 🇵🇰
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Swans Green.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                Two swans form a timeless symbol of endless love, their graceful bond reflecting unity, 
+                purity, and devotion that flows as eternal as water.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Swans Peach.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                Two swans form a timeless symbol of endless love, their graceful bond reflecting unity, 
+                purity, and devotion that flows as eternal as water.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Typography 1.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                A bold red poster blending modern and brutalist typography, featuring white and 
+                black accents with abstract text flow for a striking graphic style.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Typography 2.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                A bold orange poster blending modern and brutalist typography, featuring white and 
+                black accents with abstract text flow for a striking graphic style.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Typography 3.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                A bold green poster blending modern and brutalist typography, featuring white and 
+                black accents with abstract text flow for a striking graphic style.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/WIll design .jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                A surreal black-white poster with bold type, glitch effects, and neon red accents, 
+                blending emotion and chaos under the hopeful phrase “Everything Will Be Fine.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            </div>
+            <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Yumm.jpg" />
+              <div class="layer">
+                <h5>Poster Design</h5>
+                <p>
+                A bold red poster blending modern and brutalist typography, featuring white and 
+                black accents with abstract text flow for a striking graphic style.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="main-text" id="project">
+          <h4>Magazine <span>Designs</span></h4>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Blossom Daisy .jpg" />
+              <div class="layer">
+                <h5>Magazine Design</h5>
+                <p>
+                  Blossom radiates simplicity, purity, and loyalty A daisy rising with grace beneath gentle clouds, embodying elegance, clarity, and unwavering devotion in a design that captures the timeless essence of natural beauty.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/08092025.jpg" />
+              <div class="layer">
+                <h5>Magazine Design</h5>
+                <p>
+                  Greatness is never scheduled it strikes when least expected. In a single spark, the ordinary becomes extraordinary, and fleeting moments turn into timeless milestones. On 08.09.2025, we don’t just celebrate creativity we ignite vision, power, and the unstoppable force of ideas that redefine the future.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/October.jpg" />
+              <div class="layer">
+                <h5>Magazine Design</h5>
+                <p>
+                  "Mi mes favorito es Octubre” A month of mystery and brilliance, where a deep black background contrasts with bursts of vibrant colors, creating a striking design that embodies both elegance and energy.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Daisy.jpg" />
+              <div class="layer">
+                <h5>Magazine Design</h5>
+                <p>
+                  Bold halftone poster of a daisy, blending retro charm with modern minimalism. Striking 
+                  dots create depth, giving it a vintage yet fresh appeal.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="main-text" id="project">
+          <h4>Photo <span>Manipulation</span></h4>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/W210.jpg" />
+              <div class="layer">
+                <h5>Photo Manipulation</h5>
+                <p>
+                  A powerful visual blend of elegance and destruction showcasing a Mercedes-Benz in a dramatic crash scene, crafted with striking realism through photo manipulation.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/W210 halftone.jpg" />
+              <div class="layer">
+                <h5>Photo Manipulation</h5>
+                <p>
+                  A creative halftone-styled photo manipulation of a Mercedes-Benz crash blending retro print aesthetics with modern digital art for a dramatic visual impact.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/W210 threshold .jpg" />
+              <div class="layer">
+                <h5>Photo Manipulation</h5>
+                <p>
+                  A bold threshold style manipulation of a Mercedes-Benz crash turning impact into high-contrast art that captures intensity in pure black and white.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Black Rose.jpg" />
+              <div class="layer">
+                <h5>Photo Manipulation</h5>
+                <p>
+                  The Black Rose a whisper of mystery, a promise of love that never fades.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="row">
+              <img src="images/Cultus .jpg" />
+              <div class="layer">
+                <h5>Photo Manipulation</h5>
+                <p>
+                Cultus car poster enhanced with threshold and noise effects for edgy impact.</p>
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        <div class="main-text" id="project">
+          <h4>Photo <span>Editing</span></h4>
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Muneeb.jpg" />
+              <div class="layer">
+                <h5>Photo Editing</h5>
+                <p>
+                  A striking black-and-white photo edit highlighted with a rectangle of original colors creating a bold contrast that draws the eye to the subject's true essence.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Muneeb1.jpg" />
+              <div class="layer">
+                <h5>Photo Editing</h5>
+                <p>
+                  An electrifying halftone masterpiece infused with a dynamic blue gradient where retro comic-book energy collides with modern digital finesse, creating a visually striking artwork that demands attention.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            <div class="row">
+              <img src="images/Black nd White edited.jpg" />
+              <div class="layer">
+                <h5>Photo Editing</h5>
+                <p>
+                Edited with rectangle overlays, refined blur, and noise effects, creating a clean, modern,
+                and visually striking composition.</p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="portfolio-content">
+            <div class="row">
+              <img src="images/Ahmed.jpg" />
+              <div class="layer">
+                <h5>Photo Editing</h5>
+                <p>
+                  A bold and vibrant design that radiates joy, captures unforgettable memories, and makes the celebration feel larger than life.
+                </p>
+
+                <a href="#"
+                  ><i class="bx bx-link-external" style="color: aliceblue"></i
+                ></a>
+              </div>
+            </div>
+            
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <h2>Contact <span>Me</span></h2>
+        <h4>Lets' Work Together</h4>
+        <p>
+          Let's work together to create eye-catching designs that boost clicks
+          and make your brand stand out!
+        </p>
+        <div class="contact-list">
+          <li>
+            <button class="btn-box1" onclick="window.open('https://wa.me/qr/Q3VVRFTGTB3ZE1', '_blank')">WhatsApp</button>
+            <button class="btn-box" onclick="window.open('https://www.instagram.com/_.34.ssp/', '_blank')">Instagram</button>
+            <button class="btn-box2" onclick="window.open('https://www.linkedin.com/in/m-salman-saeed-466486373/', '_blank')">LinkedIn</button>
+            <button class="btn-box1" onclick="window.open('https://www.fiverr.com/salman_4321/make-scroll-stopping-thumbnails-for-max-youtube-views', '_blank')">Fiverr</button>
+          </li>
+        </div>
+      </div>
+    </section>
+
+    <section id="feedback-section">
+  <h2>Feedbacks</h2>
+
+  <!-- Swiper Container -->
+  <div class="feedback-swiper swiper-container">
+    <div id="feedbacksContainer" class="swiper-wrapper">
+      <!-- Feedback slides will be injected here by feedback.js -->
+    </div>
+
+    <!-- Swiper Pagination -->
+    <div class="swiper-pagination"></div>
+
+    <!-- Swiper Navigation -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+    <div class="last-text">
+      <p>Developed with love by Sam © 2025</p>
+    </div>
+    <a href="#" class="top"><i class="bx bx-up-arrow-alt"></i></a>
+
+    <!-- JS -->
+    <script type="module" src="main.js"></script>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const navbar = document.querySelector(".navbar");
+
+      menuBtn.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+        menuBtn.textContent = navbar.classList.contains("active") ? "✖" : "☰";
+      });
+    </script>
+
+    <script type="module" src="main.js"></script>
+
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <script type="module" src="feedback.js"></script>
+  </body>
+</html>

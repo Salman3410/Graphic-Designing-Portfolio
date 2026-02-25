@@ -70,6 +70,13 @@ body {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
+  grid-auto-flow: row;
+  align-items: start;
+}
+
+/* If one item is left after complete rows of 3, place it centered on its own final row. */
+.non-thumbnail-category .design-grid > .design-card:nth-last-child(1):nth-child(3n + 1) {
+  grid-column: 2;
 }
 
 .pair-row {
@@ -103,7 +110,6 @@ body {
 .non-thumbnail-category .design-media {
   aspect-ratio: 3 / 4;
   max-height: none;
-  background: #052036;
   border-radius: 12px;
   padding: 0;
 }

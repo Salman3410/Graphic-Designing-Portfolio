@@ -69,14 +69,9 @@ body {
 .non-thumbnail-category .design-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  gap: 18px;
   grid-auto-flow: row;
   align-items: start;
-}
-
-/* If one item is left after complete rows of 3, place it centered on its own final row. */
-.non-thumbnail-category .design-grid > .design-card:nth-last-child(1):nth-child(3n + 1) {
-  grid-column: 2;
 }
 
 .pair-row {
@@ -91,6 +86,7 @@ body {
 }
 
 .design-card {
+  width: 100%;
   overflow: visible;
 }
 
@@ -108,10 +104,11 @@ body {
 }
 
 .non-thumbnail-category .design-media {
-  aspect-ratio: 3 / 4;
+  height: clamp(460px, 40vw, 560px);
   max-height: none;
   border-radius: 12px;
   padding: 0;
+  overflow: visible;
 }
 
 .design-media img {
@@ -123,6 +120,10 @@ body {
   cursor: pointer;
   transform-origin: center center;
   border-radius: 12px;
+}
+
+.non-thumbnail-category .design-media img {
+  object-fit: contain;
 }
 
 .design-media img:hover {
